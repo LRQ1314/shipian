@@ -1,0 +1,30 @@
+# Local dependencies, test captures and build products
+.build/
+dist/
+*.apk
+*.aab
+*.exe
+*.jar
+*.zip
+*.class
+*.dex
+*.log
+
+# Signing and authentication
+*.p12
+*.jks
+*.pem
+*.key
+*.keystore
+*.pfx
+.env
+.env.*
+local.properties
+key.properties
+
+# Editors
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
