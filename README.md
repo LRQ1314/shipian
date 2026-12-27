@@ -2,7 +2,13 @@
 
 把分享文案或文件链接粘贴到拾片，应用会提取第一个链接并开始下载。安卓和 Windows 都能独立使用，无需自建服务器。
 
-[下载源码 ZIP](https://github.com/LRQ1314/shipian/archive/refs/heads/main.zip) · [使用说明](使用说明.txt) · [MIT 许可](LICENSE)
+## 下载正式版
+
+[安卓 APK](https://github.com/LRQ1314/shipian/releases/download/v1.2.0/Shipian-1.2.0-Android.apk) · [Windows x64 安装包 MSI](https://github.com/LRQ1314/shipian/releases/download/v1.2.0/Shipian-1.2.0-Windows-x64.msi) · [Windows x64 便携 ZIP](https://github.com/LRQ1314/shipian/releases/download/v1.2.0/Shipian-1.2.0-Windows-x64-Portable.zip)
+
+安卓下载后打开 APK。Windows 用户任选 MSI 双击安装，或完整解压便携版后运行「拾片.exe」。两个 Windows 版本都内置 Java，无需自行编译。Windows 程序未做代码签名，系统可能提示未知发布者。
+
+[版本说明和校验值](https://github.com/LRQ1314/shipian/releases/latest) · [使用说明](使用说明.txt) · [MIT 许可](LICENSE)
 
 <img src="docs/windows.png" width="390" alt="拾片 Windows 版的链接输入框、粘贴并下载按钮与任务列表">
 
@@ -27,7 +33,7 @@
 
 ## 从源码构建
 
-源码 ZIP 需要先解压并编译。以下命令适用于 Windows x64、PowerShell 7.3 或更高版本和完整的 JDK 17。请将 `JAVA_HOME` 指向 JDK 根目录，或把 JDK 的 bin 目录加入 PATH。
+[源码 ZIP](https://github.com/LRQ1314/shipian/archive/refs/heads/main.zip) 需要先解压并编译。以下命令适用于 Windows x64、PowerShell 7.3 或更高版本和完整的 JDK 17。请将 `JAVA_HOME` 指向 JDK 根目录，或把 JDK 的 bin 目录加入 PATH。
 
 ```powershell
 git clone https://github.com/LRQ1314/shipian.git
