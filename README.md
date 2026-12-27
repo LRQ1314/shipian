@@ -1,16 +1,30 @@
-# 拾片 · Shipian
+<p align="center">
+  <img src="docs/cover.jpg" alt="拾片 Shipian · 粘贴链接，自动下载 · Android 和 Windows" width="100%">
+</p>
 
-把分享文案或文件链接粘贴到拾片，应用会提取第一个链接并开始下载。安卓和 Windows 都能独立使用，无需自建服务器。
+<p align="center">
+  <strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="https://github.com/LRQ1314/shipian/releases/latest">版本记录</a> · <a href="https://github.com/LRQ1314/shipian/issues">反馈问题</a>
+</p>
+
+**拾片**是一款开源的视频和文件下载器。复制抖音、快手、B 站或 X 的整段分享文案，直接粘贴就能下载。图片、PDF 和压缩包等文件直链也能用。手机和电脑各自联网即可，电脑关机后手机照常下载。
 
 ## 下载正式版
 
-[安卓 APK](https://github.com/LRQ1314/shipian/releases/download/v1.2.0/Shipian-1.2.0-Android.apk) · [Windows x64 安装包 MSI](https://github.com/LRQ1314/shipian/releases/download/v1.2.0/Shipian-1.2.0-Windows-x64.msi) · [Windows x64 便携 ZIP](https://github.com/LRQ1314/shipian/releases/download/v1.2.0/Shipian-1.2.0-Windows-x64-Portable.zip)
+| 系统 | 下载 1.2.0 | 如何安装 |
+| --- | --- | --- |
+| Android 10 及以上 | [下载 APK](https://github.com/LRQ1314/shipian/releases/download/v1.2.0/Shipian-1.2.0-Android.apk) | 在手机上打开 APK 安装 |
+| Windows 10 / 11 x64 | [下载安装包 MSI](https://github.com/LRQ1314/shipian/releases/download/v1.2.0/Shipian-1.2.0-Windows-x64.msi) | 双击安装，从桌面或开始菜单启动 |
+| Windows 免安装版 | [下载便携 ZIP](https://github.com/LRQ1314/shipian/releases/download/v1.2.0/Shipian-1.2.0-Windows-x64-Portable.zip) | 完整解压后运行「拾片.exe」 |
 
-安卓下载后打开 APK。Windows 用户任选 MSI 双击安装，或完整解压便携版后运行「拾片.exe」。两个 Windows 版本都内置 Java，无需自行编译。Windows 程序未做代码签名，系统可能提示未知发布者。
+Windows 两个版本任选一个，都内置 Java。Windows 程序未做代码签名，系统可能提示未知发布者。可用 [SHA-256 校验清单](https://github.com/LRQ1314/shipian/releases/download/v1.2.0/SHA256SUMS.txt) 核对下载的文件。
 
-[版本说明和校验值](https://github.com/LRQ1314/shipian/releases/latest) · [使用说明](使用说明.txt) · [MIT 许可](LICENSE)
+## 粘贴后会发生什么？
 
-<img src="docs/windows.png" width="390" alt="拾片 Windows 版的链接输入框、粘贴并下载按钮与任务列表">
+下面用拾片下载它自己的便携版。粘贴链接后，任务自动入队。下载完成后点「查看」即可打开所在文件夹。
+
+<p align="center">
+  <img src="docs/demo.gif" width="760" alt="Windows 操作演示，粘贴项目 ZIP 链接，下载进度更新，任务显示已保存">
+</p>
 
 ## 可以保存什么
 
@@ -29,7 +43,7 @@
 - **Android 10 及以上**　从系统分享菜单选择「拾片」，或者复制链接后点「粘贴并下载」。下载时保持应用在前台。视频和图片保存在相册，其他文件在 `Download/拾片`。
 - **Windows 10 / 11 x64**　打开拾片后按 Ctrl + V。文件默认保存在 `Downloads\拾片`，可点「打开文件夹」查看。
 
-每次粘贴处理一个链接。可以连续粘贴多个任务，清除记录不会删除文件。仅打开来自可信来源的文件。
+每次粘贴处理一个链接。可以连续粘贴多个任务，清除记录不会删除文件。仅打开来自可信来源的文件。更多细节见[使用说明](使用说明.txt)。
 
 ## 从源码构建
 
